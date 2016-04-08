@@ -19,11 +19,15 @@ Game                 | Region | Playable? | Version tested   | Comments
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Breath of Fire 3     | NTSC-U | Yes       | 2.2              | No VAG/ADSR (echo/reverb)
-
+Breath of Fire 4     | NTSC-U | Yes       | 2.2              | Slowdown in large areas
 
 #C
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Chrono Cross         | NTSC-U | No        | 2.2              | "Failed to load ISO" message
+Crash Bandicoot 2    | NTSC-U | Yes       | 2.2              | Slight slowdown in large areas
+Crash Bandicoot 3    | NTSC-U | Yes       | 2.2              | Culling issues, slight slowdown
+
 #D
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
@@ -33,9 +37,13 @@ Game                 | Region | Playable? | Version tested   | Comments
 #F
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Final Fantasy Origins| NTSC-U | Yes       | 2.2              | Full speed
+
 #G
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Grandia              | NTSC-U | Yes       | 2.2              | Full speed, minor tearing
+
 #H
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
