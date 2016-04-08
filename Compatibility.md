@@ -3,7 +3,7 @@
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Game Name            |  NTSC  | **Yes**   | WiiSXR 2.2       | Works great with minor slow down
-Game Name 2          |  PAL   | No        | WiiSXR 2.1 Mod 4 | Crashes on Menu
+Game Name 2          |  PAL   | No        | WiiSX 2.1 Mod 4  | Crashes on Menu
 
 ###Jump to a letter:
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m)
@@ -24,7 +24,7 @@ Breath of Fire 4     | NTSC   | **Yes**   | 2.2              | Slowdown in large
 #C
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Chrono Cross         | NTSC   | **Yes**   | 2.2              | 
+Chrono Cross         | NTSC   | **Yes**   | 2.2              | Mostly perfect
 Crash Bandicoot 2    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 Crash Bandicoot 3    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 
@@ -63,6 +63,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 #M
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Mega Man Legends     | NTSC   | **Yes**   | 2.2              | Mostly Perfect
+Mega Man X5          | NTSC   | **Yes**   | 2.2              | Black screen after starting
 Mega Man X4          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 Mega Man X5          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 
