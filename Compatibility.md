@@ -18,15 +18,15 @@ Game                 | Region | Playable? | Version tested   | Comments
 #B
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Breath of Fire 3     | NTSC-U | Yes       | 2.2              | No VAG/ADSR (echo/reverb)
-Breath of Fire 4     | NTSC-U | Yes       | 2.2              | Slowdown in large areas
+Breath of Fire 3     | NTSC | Yes       | 2.2              | No VAG/ADSR (echo/reverb)
+Breath of Fire 4     | NTSC | Yes       | 2.2              | Slowdown in large areas
 
 #C
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Chrono Cross         | NTSC-U | No        | 2.2              | "Failed to load ISO" message
-Crash Bandicoot 2    | NTSC-U | Yes       | 2.2              | Slight slowdown in large areas
-Crash Bandicoot 3    | NTSC-U | Yes       | 2.2              | Culling issues, slight slowdown
+Chrono Cross         | NTSC | No          | 2.2              | "Failed to load ISO" message
+Crash Bandicoot 2    | NTSC | Yes         | 2.2              | Slight slowdown in large areas
+Crash Bandicoot 3    | NTSC | Yes         | 2.2              | Culling issues, slight slowdown
 
 #D
 Game                 | Region | Playable? | Version tested   | Comments
@@ -37,12 +37,13 @@ Game                 | Region | Playable? | Version tested   | Comments
 #F
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Final Fantasy Origins| NTSC-U | Yes       | 2.2              | Full speed
+Final Fantasy Origins| NTSC   | Yes       | 2.2              | Full speed
+Final Fantasy IX     | NTSC   | No        | 2.2              | Code dump, had to hard reboot
 
 #G
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Grandia              | NTSC-U | Yes       | 2.2              | Full speed, minor tearing
+Grandia              | NTSC   | Yes       | 2.2              | Full speed, minor screen tearing
 
 #H
 Game                 | Region | Playable? | Version tested   | Comments
@@ -62,6 +63,9 @@ Game                 | Region | Playable? | Version tested   | Comments
 #M
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Mega Man X4          | NTSC   | Yes       | 2.2              | Full speed, slight audio crackle
+Mega Man X5          | NTSC   | Yes       | 2.2              | Full speed, slight audio crackle
+
 #N
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
