@@ -38,7 +38,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Final Fantasy Origins| NTSC   | Yes       | 2.2              | Full speed
-Final Fantasy IX     | NTSC   | No        | 2.2              | Code dump, had to hard reboot
+Final Fantasy IX     | NTSC   | No        | 2.2              | Code dump
 
 #G
 Game                 | Region | Playable? | Version tested   | Comments
