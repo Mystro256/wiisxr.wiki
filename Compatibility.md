@@ -24,9 +24,9 @@ Breath of Fire 4     | NTSC | Yes       | 2.2              | Slowdown in large a
 #C
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Chrono Cross         | NTSC | No          | 2.2              | "Failed to load ISO" message
-Crash Bandicoot 2    | NTSC | Yes         | 2.2              | Slight slowdown in large areas
-Crash Bandicoot 3    | NTSC | Yes         | 2.2              | Culling issues, slight slowdown
+Chrono Cross         | NTSC | No          | 2.2              | Failed to load ISO
+Crash Bandicoot 2    | NTSC | Yes         | 2.2              | Slight slowdown
+Crash Bandicoot 3    | NTSC | Yes         | 2.2              | Slight slowdown
 
 #D
 Game                 | Region | Playable? | Version tested   | Comments
