@@ -18,6 +18,9 @@ Game                 | Region | Playable? | Version tested   | Comments
 #B
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Breath of Fire 3     | NTSC-U | Yes       | 2.2              | No VAG/ADSR (echo/reverb)
+
+
 #C
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
