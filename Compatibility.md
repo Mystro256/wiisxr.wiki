@@ -3,7 +3,7 @@
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Game Name            |  NTSC  | **Yes**   | WiiSXR 2.2       | Works great with minor slow down
-Game Name 2          |  PAL   | No        | WiiSX 2.1 Mod 4  | Crashes on Menu
+Game Name 2          |  PAL   | *No*      | WiiSX 2.1 Mod 4  | Crashes on Menu
 
 ###Jump to a letter:
 [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m)
@@ -37,8 +37,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 #F
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Final Fantasy Origins| NTSC   | Yes       | 2.2              | Audio issues
-Final Fantasy IX     | NTSC   | No        | 2.2              | Code dump
+Final Fantasy Origins| NTSC   | **Yes**   | 2.2              | Audio issues
+Final Fantasy IX     | NTSC   | *No*      | 2.2              | Code dump
 
 #G
 Game                 | Region | Playable? | Version tested   | Comments
@@ -64,7 +64,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Mega Man Legends     | NTSC   | **Yes**   | 2.2              | Mostly Perfect
-Mega Man X5          | NTSC   | **Yes**   | 2.2              | Black screen after starting
+Mega Man Legends 2   | NTSC   | *No*      | 2.2              | Black screen after starting
 Mega Man X4          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 Mega Man X5          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 
