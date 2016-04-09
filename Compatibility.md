@@ -39,7 +39,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Final Fantasy Origins| NTSC   | **Yes**   | 2.2              | Audio issues
 Final Fantasy IX     | NTSC   | *No*      | 2.2              | Code dump
-
+Final Fantasy Tactics| NTSC   | **YEs**   | 2.2              | Audio Issues
 #G
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
