@@ -15,6 +15,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 #A
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Alundra              | NTSC   | **Yes**   | 2.2              | Screen tearing
+
 #B
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
@@ -89,6 +91,9 @@ Game                 | Region | Playable? | Version tested   | Comments
 #T
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Tony Hawk's Pro Skater| NTSC  |  *No*    | 2.2              | Black screen
+Tony Hawk's Pro Skater 2| NTSC | *No*    | 2.2              | Black screen
+
 #U
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
