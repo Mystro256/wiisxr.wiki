@@ -58,6 +58,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 #J
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Jade Cocoon          | NTSC   | **Yes**   | 2.2              | Unable to save and load, slight audio/texture issues.
+
 #K
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
