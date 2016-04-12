@@ -50,7 +50,7 @@ Grandia              | NTSC   | **Yes**   | 2.2              | Full speed, minor
 #H
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
-Herc's Adventures    | NTSC   | **Yes**   | 2.2              | Audio issues opening map, random crashes
+Herc's Adventures    | NTSC   | **Yes**   | 2.2              | Audio issues opening map, random crash/freeze
 
 #I
 Game                 | Region | Playable? | Version tested   | Comments
