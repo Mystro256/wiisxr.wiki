@@ -42,6 +42,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Final Fantasy Origins| NTSC   | **Yes**   | 2.2              | Audio issues
 Final Fantasy IX     | NTSC   | *No*      | 2.2              | Code dump
 Final Fantasy Tactics| NTSC   | **Yes**   | 2.2              | Audio Issues
+Frontschweine        | PAL    | *No*      | 2.2              | Freeze after logo
 #G
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
