@@ -29,6 +29,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Chrono Cross         | NTSC   | **Yes**   | 2.2              | Mostly perfect
 Crash Bandicoot 2    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 Crash Bandicoot 3    | NTSC   | **Yes**   | 2.2              | Slight slowdown
+Crash Team Racing    | NTSC   | **no**    | 2.2              | Random Sounds at the first Logo and freeze
 
 #D
 Game                 | Region | Playable? | Version tested   | Comments
