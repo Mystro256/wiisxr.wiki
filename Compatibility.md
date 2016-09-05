@@ -107,6 +107,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 #V
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Vampire Hunter D     | NTSC   | **Yes**   | 2.2              | Black title screen but the game still works. After title screen is 99% perfect. Full speed, no audio issues.
 #W
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
