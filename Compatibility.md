@@ -96,8 +96,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 #R
 Game                 | Region | Playable? | Version tested   | Comments
-rayman 2             | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 ---------------------|--------|-----------|------------------|-------------------------------------
+rayman 2             | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 #S
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
