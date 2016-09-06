@@ -31,7 +31,7 @@ Crash Bandicoot 2    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 Crash Bandicoot 3    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 Crash Bash           | NTSC   | **NO**    | 2.2              | Freeze at first logo (No voice sound)
 Crash Team Racing    | NTSC   | **no**    | 2.2              | Random Sounds at the first Logo and freeze
-Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Mostly perfect (90-100%)
+Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Works great with minor slow down work in 90-100%
 #D
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
@@ -80,7 +80,7 @@ Mega Man Legends 2   | NTSC   | *No*      | 2.2              | Black screen afte
 Mega Man X4          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 Mega Man X5          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 Medevil              | NTSC   | **YES**   | 2.2              | Full speed, sometime slow down
-Medevil II           | NTSC   | **YES**   | 2.2              | Full speed, sometime slow down
+Medevil II           | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 
 #N
 Game                 | Region | Playable? | Version tested   | Comments
@@ -96,6 +96,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 #R
 Game                 | Region | Playable? | Version tested   | Comments
+rayman 2             | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 ---------------------|--------|-----------|------------------|-------------------------------------
 #S
 Game                 | Region | Playable? | Version tested   | Comments
@@ -107,7 +108,7 @@ Tony Hawk's Pro Skater| NTSC  |  *No*    | 2.2              | Black screen
 Tony Hawk's Pro Skater 2| NTSC | *No*    | 2.2              | Black screen
 Tomb Raider          | NTSC/PAL| *NO*     | 2.2              | Black screen after start new game
 Tomb Raider II       | NTSC   |  *NO*     | 2.2              | Black screen after start new game
-Tomb Raider III      | NTSC   |  *YES*    | 2.2              | Dithering on "None" amd work fine 70-99% speed, some sounds glitch
+Tomb Raider III      | NTSC   |  *YES*    | 2.2              | Dithering on "None" amd work fine 70-100% speed, some sounds glitch
 #U
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
