@@ -12,6 +12,7 @@ Game Name 2          |  PAL   | *No*      | WiiSX 2.1 Mod 4  | Crashes on Menu
 #[#]
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+40 Winks      |  NTSC  | *NO*   | WiiSXR 2.2       | glitch screen on start game and crash
 #A
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
