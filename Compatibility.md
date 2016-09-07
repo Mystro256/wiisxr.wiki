@@ -30,8 +30,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 Chrono Cross         | NTSC   | **Yes**   | 2.2              | Mostly perfect
 Crash Bandicoot 2    | NTSC   | **Yes**   | 2.2              | Slight slowdown
 Crash Bandicoot 3    | NTSC   | **Yes**   | 2.2              | Slight slowdown
-Crash Bash           | NTSC   | **NO**    | 2.2              | Freeze at first logo (No voice sound)
-Crash Team Racing    | NTSC   | **no**    | 2.2              | Random Sounds at the first Logo and freeze
+Crash Bash           | NTSC   | *NO*    | 2.2              | Freeze at first logo (No voice sound)
+Crash Team Racing    | NTSC   | *No*    | 2.2              | Random Sounds at the first Logo and freeze
 Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Works great with minor slow down work in 90-100%
 #D
 Game                 | Region | Playable? | Version tested   | Comments
@@ -55,8 +55,8 @@ Grandia              | NTSC   | **Yes**   | 2.2              | Full speed, minor
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Herc's Adventures    | NTSC   | **No**    | 2.2              | Audio issues opening map, random crash/freeze, controller freezes.
-Harry Potter and the Chamber of Secrets  | NTSC/PAL  | **No**    | 2.2              | frezz/crash after Warner Bros logo
-Harry Potter and the Philosopher's Stone | NTSC/PAL   | **No**    | 2.2              | frezz/crash after Warner Bros logo
+Harry Potter and the Chamber of Secrets  | NTSC/PAL  | *No*    | 2.2              | frezz/crash after Warner Bros logo
+Harry Potter and the Philosopher's Stone | NTSC/PAL   | *No*    | 2.2              | frezz/crash after Warner Bros logo
 
 
 #I
