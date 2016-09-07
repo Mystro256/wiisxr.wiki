@@ -110,6 +110,7 @@ Tony Hawk's Pro Skater 2| NTSC | *No*    | 2.2              | Black screen
 Tomb Raider          | NTSC/PAL| *NO*     | 2.2              | Black screen after start new game
 Tomb Raider II       | NTSC   |  *NO*     | 2.2              | Black screen after start new game
 Tomb Raider III      | NTSC   |  *YES*    | 2.2              | Dithering on "None" and work fine 70-100% speed, some sounds glitch
+TOMBA 2              | NTSC   | **Yes**   | 2.2              | some audio issues
 #U
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
