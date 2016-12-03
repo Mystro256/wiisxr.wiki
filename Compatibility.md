@@ -34,7 +34,7 @@ Crash Bash           | NTSC   | *NO*    | 2.2              | Freeze at first log
 Crash Bandicoot Racing   | NTSC-J   | *No*    | 2.2              | SCPS-10118: Random Sounds at the first Logo and freeze 
 Crash Team Racing    | NTSC-J   | *No*    | 2.2              | SCPS-45470: Random Sounds at the first Logo and freeze 
 Crash Team Racing    | NTSC-U   | *No*    | 2.2              | SCUS-94426: Random Sounds at the first Logo and freeze 
-Crash Team Racing    | NTSC-U   | *Yes*    | 2.2              | SCUS-94459: Playable with Issues. Characters on cars, some NPC's and most items boxes are invisible, music sometimes doesn't play. The game itself is still playable but you may run into invisible nitro crates and such stuff because they are invisible most of the time. Only the wheels remains visible.  
+Crash Team Racing    | NTSC-U   | *Yes*    | 2.2              | SCUS-94459: Playable with Issues. Characters on cars, some NPC's and most items boxes are invisible, music sometimes doesn't play. The game is still playable but you may run into invisible nitro crates and such stuff due to graphic glitches. Only the wheels remains visible.  
 Crash Team Racing    | PAL-M   | *No*    | 2.2              | SCES-02105: Random Sounds at the first Logo and freeze 
 Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Works great with minor slow down work in 90-100%
 #D
