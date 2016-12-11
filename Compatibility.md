@@ -78,6 +78,7 @@ Jade Cocoon          | NTSC   | **Yes**   | 2.2              | Unable to save an
 #K
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
+Koudelka             | PAL    | **Yes**   | 2.2              | random freeze in cutscenes, Slowdown in battles.
 #L
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
