@@ -26,6 +26,7 @@ Ape Escape           | NTSC   | **No**    | 2.2              | Crashes at the An
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Bugs Bunny & Taz: Time Busters     | NTSC   | **Yes**   | 2.2              | Issues, sometimes the game doesn't detect floor and your character falls beneath the level, always respawning you at a fixed point. This is a problem latter in the game when you can't call your buddy back and you have to redo the entire level because of this.
+Brave Fencer Musashiden     | NTSC   | **Yes**   | 2.3              | Save/Load sound remains throught the game(This doesnt happen from the beginning, only when you tried to save and load a game save)
 Breath of Fire 3     | NTSC   | **Yes**   | 2.2              | No VAG/ADSR (echo/reverb)
 Breath of Fire 4     | NTSC   | **Yes**   | 2.2              | Slowdown in large areas
 
