@@ -51,6 +51,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Digimon Rumble Arena | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate.
 Dragon Ball GT: Final Bout | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate.
 Dragon Ball GT: Final Bout | NTSC-J | Yes       | 2.2              | Near perfect, stable framerate.
+Digimon World        | NTSC-U | Yes       | 2.3              | Works perfectly.
 
 # E
 Game                 | Region | Playable? | Version tested   | Comments
