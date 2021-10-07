@@ -76,6 +76,7 @@ Grandia              | NTSC   | **Yes**   | 2.2              | Full speed, minor
 # H
 Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
 ---------------------|--------|-----------|------------------|-------------------------------------|-------------
+Hello Kitty: Cube Frenzy          | NTSC   | **Yes**   | 2.2              |
 Herc's Adventures    | NTSC   | **No**    | 2.2              | Audio issues opening map, random crash/freeze, controller freezes.
 Harry Potter and the Chamber of Secrets  | NTSC/PAL  | *No*    | 2.2              | frezz/crash after Warner Bros logo
 Harry Potter and the Philosopher's Stone | NTSC/PAL   | *No*    | 2.2              | frezz/crash after Warner Bros logo
