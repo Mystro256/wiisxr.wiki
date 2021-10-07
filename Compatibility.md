@@ -108,6 +108,7 @@ Mega Man Legends     | NTSC   | **Yes**   | 2.2              | Mostly Perfect
 Mega Man Legends 2   | NTSC   | *No*      | 2.2              | Black screen after starting
 Mega Man X4          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
 Mega Man X5          | NTSC   | **Yes**   | 2.2              | Full speed, slight audio crackle
+Mega Man X6          | NTSC   | **No**   | 2.2              | Crashes after starting the first stage.
 Medevil              | NTSC   | **YES**   | 2.2              | Full speed, sometime slow down
 Medevil II           | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 Muppet Racemania     | NTSC   | *Yes*      | 2.2              | Lag in some parts, runs better with Dithering off. Frameskip can be enabled but I don't think is necessary as most of the time the framerate is stable.
