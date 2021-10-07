@@ -57,25 +57,25 @@ Driver 2 (v1.0) | NTSC-U | NO (1)       | 2.2              | Freezes. No works o
 
 
 # E
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # F
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Final Fantasy Origins| NTSC   | **Yes**   | 2.2              | Audio issues
 Final Fantasy IX     | NTSC   | *No*      | 2.2              | Works on the previous retroarch beetle psx core builds but Code dumps and freezes at the latest wiisx builds.
 Final Fantasy Tactics| NTSC   | **Yes**   | 2.2              | Audio Issues
 Frontschweine        | PAL    | *No*      | 2.2              | Freeze after logo
 
 # G
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Grandia              | NTSC   | **Yes**   | 2.2              | Full speed, minor screen tearing
 
 # H
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Herc's Adventures    | NTSC   | **No**    | 2.2              | Audio issues opening map, random crash/freeze, controller freezes.
 Harry Potter and the Chamber of Secrets  | NTSC/PAL  | *No*    | 2.2              | frezz/crash after Warner Bros logo
 Harry Potter and the Philosopher's Stone | NTSC/PAL   | *No*    | 2.2              | frezz/crash after Warner Bros logo
