@@ -1,7 +1,7 @@
 ### Template/Example:
 
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Game Name            |  NTSC  | **Yes**   | WiiSXR 2.2       | Works great with minor slow down
 Game Name 2          |  PAL   | *No*      | WiiSX 2.1 Mod 4  | Crashes on Menu
 
@@ -11,20 +11,20 @@ Game Name 2          |  PAL   | *No*      | WiiSX 2.1 Mod 4  | Crashes on Menu
 
 # [#]
 
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 40 Winks             |  NTSC  | *NO*   | WiiSXR 2.2       | glitch screen on start game and crash
 3D Lemmings          |  NTSC  | *NO*   | 2.2              | Plays through loadings screens then hangs on BS
 
 # A
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Alundra              | NTSC   | **Yes**   | 2.2              | Screen tearing
 Ape Escape           | NTSC   | **No**    | 2.2              | Crashes at the Analog Controller Screen.
 
 # B
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Bugs Bunny & Taz: Time Busters     | NTSC   | **Yes**   | 2.2              | Issues, sometimes the game doesn't detect floor and your character falls beneath the level, always respawning you at a fixed point. This is a problem latter in the game when you can't call your buddy back and you have to redo the entire level because of this.
 Brave Fencer Musashiden     | NTSC   | **Yes**   | 2.3              | Save/Load sound remains throught the game(This doesnt happen from the beginning, only when you tried to save and load a game save)
 Breath of Fire 3     | NTSC   | **Yes**   | 2.2              | No VAG/ADSR (echo/reverb)
@@ -81,17 +81,17 @@ Harry Potter and the Chamber of Secrets  | NTSC/PAL  | *No*    | 2.2            
 Harry Potter and the Philosopher's Stone | NTSC/PAL   | *No*    | 2.2              | frezz/crash after Warner Bros logo
 
 # I
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # J
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Jade Cocoon          | NTSC   | **Yes**   | 2.2              | Unable to save and load, slight audio/texture issues.
 
 # K
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Koudelka             | PAL    | **Yes**   | 2.2              | random freeze in cutscenes, Slowdown in battles.
 
 # L
@@ -100,8 +100,8 @@ Game                 | Region | Playable? | Version tested   | Comments
 Looney Tunes: Sheep Raider     | NTSC   | **Yes**   | 2.2              | Mostly Perfect, Dithering can be turned off for better framerate.
 
 # M
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Marvel vs. Capcom: Clash of Super Heroes | NTSC-U | Yes | 2.2 | Mostly Perfect. No issues encountered.
 Mega Man Legends     | NTSC   | **Yes**   | 2.2              | Mostly Perfect
 Mega Man Legends 2   | NTSC   | *No*      | 2.2              | Black screen after starting
@@ -112,64 +112,64 @@ Medevil II           | NTSC   | **YES**   | 2.2              | Full speed, with 
 Muppet Racemania     | NTSC   | *Yes*      | 2.2              | Lag in some parts, runs better with Dithering off. Frameskip can be enabled but I don't think is necessary as most of the time the framerate is stable.
 
 # N
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # O
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # P
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Pepsiman             | NTSC-J | Yes       | 2.2              | Pepsiman is love, Pepsiman is life. PEPSIMAN!!! Oh and by the way game runs smooth.
 
 # Q
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # R
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Rayman 2             | NTSC   | **YES**   | 2.2              | Full speed, with minor slow down
 
 # S
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # T
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Tekken III           | NTSC   |  **YES**  | 2.2              | Runs between 40-50fps, if you want to run at 60fps then Set Dithering on "None", Limit FPS ON, Frame Skip "ON" and that will do the trick.
-Tony Hawk's Pro Skater| NTSC  |  *No*    | 2.2              | Black screen
-Tony Hawk's Pro Skater 2| NTSC | *No*    | 2.2              | Black screen
+Tony Hawk's Pro Skater| NTSC  |  *No*    | 2.2              | Crashes with a loud noise. Because a Anti-piracy copyprotection by Activision. No works on original PCSX-R 1.9.94 on my PC.
+Tony Hawk's Pro Skater 2| NTSC | *No*    | 2.2              | Crashes with a loud noise. Because a Anti-piracy copyprotection by Activision. No works on original PCSX-R 1.9.94 on my PC.
 Tomb Raider          | NTSC/PAL| *NO*     | 2.2              | Black screen after start new game
 Tomb Raider II       | NTSC   |  *NO*     | 2.2              | Black screen after start new game
 Tomb Raider III      | NTSC   |  **YES**  | 2.2              | Dithering on "None" and work fine 70-100% speed, some sounds glitch
 TOMBA 2              | NTSC   | **Yes**   | 2.2              | some audio issues
 
 # U
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # V
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Vampire Hunter D     | NTSC   | **Yes**   | 2.2              | Black title screen but the game still works. After title screen is 99% perfect. Full speed, no audio issues.
 
 # W
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # X
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 
 # Y
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Yu-Gi-Oh! Forbidden Memories | NTSC-U | Yes | 2.2 | Stable framerate. Pretty perfect. No errors encountered.
 
 # Z
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
