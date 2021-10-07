@@ -32,7 +32,7 @@ Breath of Fire 4     | NTSC   | **Yes**   | 2.2              | Slowdown in large
 
 # C
 Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
----------------------|--------|-----------|------------------|-------------------------------------
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Chaos break          | PAL    | **Yes**   | 2.2              | works perfectly.
 Chrono Cross         | NTSC   | **Yes**   | 2.2              | Mostly perfect
 Crash Bandicoot 2    | NTSC   | **Yes**   | 2.2              | Slight slowdown
