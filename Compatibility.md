@@ -62,7 +62,7 @@ Game                 | Region | Playable? | Version tested   | Comments
 Game                 | Region | Playable? | Version tested   | Comments
 ---------------------|--------|-----------|------------------|-------------------------------------
 Final Fantasy Origins| NTSC   | **Yes**   | 2.2              | Audio issues
-Final Fantasy IX     | NTSC   | *No*      | 2.2              | Code dump
+Final Fantasy IX     | NTSC   | *No*      | 2.2              | Works on the previous retroarch beetle psx core builds but Code dumps and freezes at the latest wiisx builds.
 Final Fantasy Tactics| NTSC   | **Yes**   | 2.2              | Audio Issues
 Frontschweine        | PAL    | *No*      | 2.2              | Freeze after logo
 
