@@ -46,7 +46,7 @@ Crash Team Racing    | PAL-M   | *No*    | 2.2              | SCES-02105: Random
 Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Works great with minor slow down work in 90-100%
 
 # D
-Game                 | Region | Playable? | Version tested   | Comments 
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
 ---------------------|--------|-----------|------------------|-------------------------------------|-------------
 Digimon Rumble Arena | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate. | -
 Digimon World        | NTSC-U | Yes       | 2.3              | Works perfectly. | -
