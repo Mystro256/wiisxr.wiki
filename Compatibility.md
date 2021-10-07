@@ -31,7 +31,7 @@ Breath of Fire 3     | NTSC   | **Yes**   | 2.2              | No VAG/ADSR (echo
 Breath of Fire 4     | NTSC   | **Yes**   | 2.2              | Slowdown in large areas
 
 # C
-Game                 | Region | Playable? | Version tested   | Comments
+Game                 | Region | Playable? | Version tested   | Comments                            | Crash Reason
 ---------------------|--------|-----------|------------------|-------------------------------------
 Chaos break          | PAL    | **Yes**   | 2.2              | works perfectly.
 Chrono Cross         | NTSC   | **Yes**   | 2.2              | Mostly perfect
@@ -46,14 +46,14 @@ Crash Team Racing    | PAL-M   | *No*    | 2.2              | SCES-02105: Random
 Castlevania SOTN     | NTSC   | **Yes**   | 2.2              | Works great with minor slow down work in 90-100%
 
 # D
-Game                 | Region | Playable? | Version tested   | Comments
----------------------|--------|-----------|------------------|-------------------------------------
-Digimon Rumble Arena | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate.
-Digimon World        | NTSC-U | Yes       | 2.3              | Works perfectly.
-Dragon Ball GT: Final Bout | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate.
-Dragon Ball GT: Final Bout | NTSC-J | Yes       | 2.2              | Near perfect, stable framerate.
-Driver: You Are the Wheelman (USA)    | NTSC-U | YES       | 2.2              | Works.
-Driver 2 (v1.0) | NTSC-U | NO (1)       | 2.2              | Freezes. No works on original PCSX-R 1.9.94 on my PC.
+Game                 | Region | Playable? | Version tested   | Comments 
+---------------------|--------|-----------|------------------|-------------------------------------|-------------
+Digimon Rumble Arena | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate. | -
+Digimon World        | NTSC-U | Yes       | 2.3              | Works perfectly. | -
+Dragon Ball GT: Final Bout | NTSC-U | Yes       | 2.2              | Near perfect, stable framerate. | -
+Dragon Ball GT: Final Bout | NTSC-J | Yes       | 2.2              | Near perfect, stable framerate. | -
+Driver: You Are the Wheelman (USA)    | NTSC-U | YES       | 2.2              | Works. | -
+Driver 2 (v1.0) | NTSC-U | NO (1)       | 2.2              | Freezes. No works on original PCSX-R 1.9.94 on my PC. |  Weird Game, Removing a UltraISO instruction from a Videos directory make it work???
 
 
 # E
